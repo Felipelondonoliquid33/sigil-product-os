@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="./assets/banner.svg" alt="Sigil Product OS Banner" width="100%" />
+</div>
+
 # Sigil Product OS
 
 > **Liquid AI Product Delivery Methodology** for AI Product Managers, AI Delivery Leads, and one-person product teams — designed to wrap and feed **`hola-ai`** (XP + TDD) without overlapping it.
